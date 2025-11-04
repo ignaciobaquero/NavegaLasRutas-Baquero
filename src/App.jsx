@@ -14,13 +14,14 @@ function App() {
       <div style={{ backgroundColor: "black", minHeight: "100vh", color: "white" }}>
         <Routes>
           <Route path="/" element={<Inicio />} />
-          <Route path="/productos" element={<Productos />} />
-          <Route path="/productos/:id" element={<ProductoDetalle />} />
+
           <Route path="/sucursales" element={<Sucursales />} />
           <Route path="/contacto" element={<Contacto />} />
+          <Route path="/productos" element={<Productos />} />
+          <Route path="/productos/:id" element={<ProductoDetalle />} />
         </Routes>
 
-        <ItemListContainer />
+    <ItemListContainer />
       </div>
     </>
   );
